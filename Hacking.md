@@ -1,0 +1,1 @@
+This page documents various development conventions for contributing to Nwipe.
